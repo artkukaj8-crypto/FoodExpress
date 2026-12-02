@@ -1,0 +1,1702 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="FoodExpress - Porosit ushqimin tënd të preferuar online dhe shijoje në shtëpi.">
+
+    <meta name="keywords"
+        content="FoodExpress, porosi ushqimi, dërgesa ushqimi, restorante, Kosovë">
+
+    <meta name="author" content="FoodExpress">
+
+    <title>FoodExpress | Porosit ushqimin tënd të preferuar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         ANNOUNCEMENT BAR
+    ====================================== -->
+
+    <div class="announcement-bar">
+        <div class="container announcement-content">
+            <p>
+                <i class="fa-solid fa-truck-fast"></i>
+                Porosit online dhe shijoje ushqimin tënd të preferuar!
+            </p>
+
+            <span>
+                <i class="fa-solid fa-clock"></i>
+                Shërbim çdo ditë
+            </span>
+        </div>
+    </div>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="main-header">
+
+        <div class="container header-content">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </span>
+
+                <span>
+                    Food<span>Express</span>
+                    <small>Shija vjen te ti</small>
+                </span>
+            </a>
+
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Hap menynë">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <nav class="navbar" id="navbar">
+
+                <a href="#home" class="nav-link active">Ballina</a>
+
+                <a href="#restaurants" class="nav-link">Restorantet</a>
+
+                <a href="#categories" class="nav-link">Kategoritë</a>
+
+                <a href="#menu" class="nav-link">Menuja</a>
+
+                <a href="#offers" class="nav-link">Ofertat</a>
+
+                <a href="#about" class="nav-link">Rreth nesh</a>
+
+                <a href="#contact" class="nav-link">Kontakti</a>
+
+            </nav>
+
+
+            <div class="header-actions">
+
+                <a href="#favorites" class="header-icon"
+                    aria-label="Favoritet">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <button class="cart-button" id="cartButton">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Shporta</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="hero-section" id="home">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <span class="section-label">
+                        <i class="fa-solid fa-star"></i>
+                        MIRË SE ERDHËT NË FOOD EXPRESS
+                    </span>
+
+                    <h1>
+                        Ushqimi yt i preferuar,
+                        <span>vetëm një klik larg!</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Zbulo shije të reja, zgjedh restorantin tënd
+                        të preferuar dhe porosit ushqimin që të pëlqen.
+                        Ne e bëjmë porositjen më të lehtë për ty.
+                    </p>
+
+
+                    <form class="hero-search" id="searchForm">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="search"
+                            id="searchInput"
+                            placeholder="Kërko pizza, burger, pasta..."
+                            aria-label="Kërko ushqim"
+                        >
+
+                        <button type="submit">
+                            Kërko
+                        </button>
+
+                    </form>
+
+
+                    <div class="hero-buttons">
+
+                        <a href="#menu" class="btn btn-primary">
+                            Shiko menynë
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#how-it-works" class="btn btn-secondary">
+                            Si funksionon?
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-statistics">
+
+                        <div class="hero-stat">
+                            <strong>500+</strong>
+                            <span>Porosi demonstrative</span>
+                        </div>
+
+                        <div class="hero-stat">
+                            <strong>30+</strong>
+                            <span>Ushqime në menu</span>
+                        </div>
+
+                        <div class="hero-stat">
+                            <strong>4.9</strong>
+                            <span>Vlerësim mesatar</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image-wrapper">
+
+                    <div class="hero-image-main">
+                        <img
+                            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000"
+                            alt="Pizza e freskët"
+                        >
+                    </div>
+
+                    <div class="hero-floating-card">
+                        <span class="floating-icon">
+                            <i class="fa-solid fa-motorcycle"></i>
+                        </span>
+
+                        <div>
+                            <strong>Dërgesë e shpejtë</strong>
+                            <small>Porosia jote në rrugë!</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-rating-card">
+                        <strong>4.9/5</strong>
+                        <span>★★★★★</span>
+                        <small>Vlerësime pozitive</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SERVICE BENEFITS
+        ====================================== -->
+
+        <section class="benefits-section">
+
+            <div class="container benefits-grid">
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+
+                    <div>
+                        <h3>Dërgesë e shpejtë</h3>
+                        <p>Porositë organizohen për dërgesë.</p>
+                    </div>
+                </article>
+
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-bowl-food"></i>
+                    </div>
+
+                    <div>
+                        <h3>Ushqim cilësor</h3>
+                        <p>Zgjedhje të ndryshme ushqimesh.</p>
+                    </div>
+                </article>
+
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+
+                    <div>
+                        <h3>Pagesë fleksibile</h3>
+                        <p>Zgjedh mënyrën e pagesës.</p>
+                    </div>
+                </article>
+
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <div>
+                        <h3>Mbështetje</h3>
+                        <p>Na kontakto për ndihmë.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             RESTAURANTS
+        ====================================== -->
+
+        <section class="section restaurants-section" id="restaurants">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">ZGJEDHJA JOTE</span>
+
+                        <h2>Restorantet e preferuara</h2>
+
+                        <p>
+                            Zbulo vende të ndryshme ku mund të gjesh
+                            ushqimin që të pëlqen.
+                        </p>
+                    </div>
+
+                    <a href="#menu" class="text-link">
+                        Shiko ushqimet
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="restaurant-grid">
+
+                    <article class="restaurant-card">
+
+                        <div class="restaurant-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                                alt="Restorant pizza"
+                            >
+
+                            <span class="restaurant-badge">Popullor</span>
+                        </div>
+
+                        <div class="restaurant-info">
+                            <h3>Pizza House</h3>
+                            <p>Pizza dhe ushqime italiane</p>
+
+                            <div class="restaurant-meta">
+                                <span><i class="fa-solid fa-star"></i> 4.9</span>
+                                <span><i class="fa-regular fa-clock"></i> 25-35 min</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="restaurant-card">
+
+                        <div class="restaurant-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                                alt="Restorant burger"
+                            >
+                        </div>
+
+                        <div class="restaurant-info">
+                            <h3>Burger Point</h3>
+                            <p>Burger dhe ushqime të shpejta</p>
+
+                            <div class="restaurant-meta">
+                                <span><i class="fa-solid fa-star"></i> 4.8</span>
+                                <span><i class="fa-regular fa-clock"></i> 20-30 min</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="restaurant-card">
+
+                        <div class="restaurant-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700"
+                                alt="Restorant pasta"
+                            >
+                        </div>
+
+                        <div class="restaurant-info">
+                            <h3>Italian Taste</h3>
+                            <p>Pasta dhe specialitete italiane</p>
+
+                            <div class="restaurant-meta">
+                                <span><i class="fa-solid fa-star"></i> 4.7</span>
+                                <span><i class="fa-regular fa-clock"></i> 30-40 min</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="restaurant-card">
+
+                        <div class="restaurant-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                                alt="Restorant tradicional"
+                            >
+                        </div>
+
+                        <div class="restaurant-info">
+                            <h3>Tradita</h3>
+                            <p>Ushqime tradicionale</p>
+
+                            <div class="restaurant-meta">
+                                <span><i class="fa-solid fa-star"></i> 4.9</span>
+                                <span><i class="fa-regular fa-clock"></i> 30-45 min</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CATEGORIES
+        ====================================== -->
+
+        <section class="section categories-section" id="categories">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">GJENDE PRODUKTIN</span>
+
+                    <h2>Çfarë dëshiron të hash sot?</h2>
+
+                    <p>
+                        Zgjedh kategorinë dhe eksploro ushqimet tona.
+                    </p>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="pizza">
+                        <img
+                            src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=400"
+                            alt="Pizza"
+                        >
+                        <span>Pizza</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="burger">
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400"
+                            alt="Burger"
+                        >
+                        <span>Burger</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="pasta">
+                        <img
+                            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400"
+                            alt="Pasta"
+                        >
+                        <span>Pasta</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="salad">
+                        <img
+                            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400"
+                            alt="Sallata"
+                        >
+                        <span>Sallata</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="dessert">
+                        <img
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400"
+                            alt="Ëmbëlsira"
+                        >
+                        <span>Ëmbëlsira</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="drink">
+                        <img
+                            src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=400"
+                            alt="Pije"
+                        >
+                        <span>Pije</span>
+                    </button>
+
+
+                    <button class="category-card" data-category="traditional">
+                        <img
+                            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400"
+                            alt="Ushqime tradicionale"
+                        >
+                        <span>Tradicionale</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MENU
+        ====================================== -->
+
+        <section class="section menu-section" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">MENUJA JONË</span>
+
+                        <h2>Zgjedh ushqimin tënd</h2>
+
+                        <p>
+                            Shiko produktet, çmimet dhe përshkrimet.
+                        </p>
+                    </div>
+
+                    <div class="menu-sort">
+                        <label for="sortSelect">Rendit sipas:</label>
+
+                        <select id="sortSelect">
+                            <option value="default">Të gjitha</option>
+                            <option value="low">Çmimi: më i ulët</option>
+                            <option value="high">Çmimi: më i lartë</option>
+                            <option value="name">Emri</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="menu-filters">
+
+                    <button class="filter-btn active" data-category="all">
+                        Të gjitha
+                    </button>
+
+                    <button class="filter-btn" data-category="pizza">
+                        Pizza
+                    </button>
+
+                    <button class="filter-btn" data-category="burger">
+                        Burger
+                    </button>
+
+                    <button class="filter-btn" data-category="pasta">
+                        Pasta
+                    </button>
+
+                    <button class="filter-btn" data-category="salad">
+                        Sallata
+                    </button>
+
+                    <button class="filter-btn" data-category="dessert">
+                        Ëmbëlsira
+                    </button>
+
+                    <button class="filter-btn" data-category="drink">
+                        Pije
+                    </button>
+
+                    <button class="filter-btn" data-category="traditional">
+                        Tradicionale
+                    </button>
+
+                </div>
+
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Produktet shfaqen nga JavaScript -->
+                </div>
+
+
+                <div class="empty-state hidden" id="noProducts">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h3>Nuk u gjet asnjë produkt</h3>
+                    <p>Provo të kërkosh me një emër tjetër.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SPECIAL OFFER
+        ====================================== -->
+
+        <section class="offers-section" id="offers">
+
+            <div class="container offer-content">
+
+                <div class="offer-text">
+
+                    <span class="offer-label">
+                        OFERTË SPECIALE
+                    </span>
+
+                    <h2>
+                        Shijo më shumë,
+                        <span>paguaj më pak!</span>
+                    </h2>
+
+                    <p>
+                        Përdor kodin promocional për të përfituar
+                        zbritje në porosinë tënde.
+                    </p>
+
+                    <div class="coupon-display">
+                        <span>FOOD10</span>
+                        <small>10% ZBRITJE</small>
+                    </div>
+
+                    <a href="#menu" class="btn btn-light">
+                        Shiko ofertën
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="offer-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900"
+                        alt="Ushqim special"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             HOW IT WORKS
+        ====================================== -->
+
+        <section class="section how-section" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">SA E LEHTË!</span>
+
+                    <h2>Si funksionon FoodExpress?</h2>
+
+                    <p>
+                        Vetëm disa hapa për të marrë ushqimin që dëshiron.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <article class="step-card">
+
+                        <span class="step-number">01</span>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <h3>Zgjedh ushqimin</h3>
+
+                        <p>
+                            Eksploro menynë dhe zgjedh produktet
+                            që dëshiron të porositësh.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card">
+
+                        <span class="step-number">02</span>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+
+                        <h3>Shto në shportë</h3>
+
+                        <p>
+                            Kontrollo produktet dhe plotëso
+                            të dhënat e porosisë.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card">
+
+                        <span class="step-number">03</span>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+
+                        <h3>Konfirmo porosinë</h3>
+
+                        <p>
+                            Zgjedh mënyrën e pagesës dhe konfirmo
+                            porosinë tënde.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card">
+
+                        <span class="step-number">04</span>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-motorcycle"></i>
+                        </div>
+
+                        <h3>Shijoje ushqimin</h3>
+
+                        <p>
+                            Në këtë platformë demonstrative mund
+                            të kontrollosh statusin e porosisë.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ORDER TRACKING
+        ====================================== -->
+
+        <section class="tracking-section" id="tracking">
+
+            <div class="container tracking-container">
+
+                <div class="tracking-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="tracking-content">
+
+                    <span class="section-label">NDIQ POROSINË</span>
+
+                    <h2>Ku është porosia jote?</h2>
+
+                    <p>
+                        Shkruaj numrin e porosisë për të kontrolluar
+                        statusin e saj.
+                    </p>
+
+                    <form class="tracking-form" id="trackingForm">
+
+                        <input
+                            type="text"
+                            id="trackingNumber"
+                            placeholder="Shembull: FE-12345678"
+                            required
+                        >
+
+                        <button type="submit" class="btn btn-primary">
+                            Kontrollo
+                        </button>
+
+                    </form>
+
+                    <div id="trackingResult" class="tracking-result"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FAVORITES
+        ====================================== -->
+
+        <section class="section favorites-section" id="favorites">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">TË PREFERUARAT</span>
+
+                        <h2>Ushqimet e tua të preferuara</h2>
+
+                        <p>
+                            Produktet që ke ruajtur për t'i porositur më vonë.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="products-grid" id="favoritesGrid">
+                    <!-- Favoritet shfaqen nga JavaScript -->
+                </div>
+
+
+                <div class="empty-state" id="emptyFavorites">
+                    <i class="fa-regular fa-heart"></i>
+                    <h3>Nuk ke ende produkte të preferuara</h3>
+                    <p>Shto produkte nga menuja duke klikuar zemrën.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ORDER HISTORY
+        ====================================== -->
+
+        <section class="section history-section" id="orderHistory">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">POROSITË E TUA</span>
+
+                        <h2>Historia e porosive</h2>
+
+                        <p>
+                            Shiko porositë e regjistruara në këtë shfletues.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="order-history-list" id="orderHistoryList">
+                    <!-- Historia shfaqet nga JavaScript -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ABOUT US
+        ====================================== -->
+
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000"
+                        alt="Restorant dhe ushqim"
+                    >
+
+                    <div class="about-experience">
+                        <strong>FoodExpress</strong>
+                        <span>Shërbim modern porosish</span>
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="section-label">RRETH FOOD EXPRESS</span>
+
+                    <h2>
+                        Ne e bëjmë porositjen e ushqimit më të lehtë.
+                    </h2>
+
+                    <p>
+                        FoodExpress është një projekt i krijuar për të
+                        lehtësuar procesin e porositjes së ushqimit
+                        përmes internetit.
+                    </p>
+
+                    <p>
+                        Platforma u mundëson përdoruesve të kërkojnë
+                        ushqime, të eksplorojnë kategori, të shtojnë
+                        produkte në shportë dhe të krijojnë porosi
+                        përmes një ndërfaqeje të organizuar.
+                    </p>
+
+
+                    <div class="about-points">
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Menu e organizuar
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Shportë interaktive
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Proces i thjeshtë porositjeje
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Dizajn për pajisje të ndryshme
+                        </div>
+
+                    </div>
+
+
+                    <a href="#menu" class="btn btn-primary">
+                        Eksploro menynë
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CUSTOMER REVIEWS
+        ====================================== -->
+
+        <section class="section reviews-section" id="reviews">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">VLERËSIMET</span>
+
+                    <h2>Çfarë thonë përdoruesit?</h2>
+
+                    <p>
+                        Vlerësimet demonstruese të platformës FoodExpress.
+                    </p>
+
+                </div>
+
+
+                <div class="reviews-grid">
+
+                    <article class="review-card">
+
+                        <div class="review-stars">★★★★★</div>
+
+                        <p>
+                            "Platformë e thjeshtë dhe e organizuar.
+                            Produktet janë të lehta për t'u gjetur."
+                        </p>
+
+                        <div class="review-user">
+                            <div class="review-avatar">A</div>
+
+                            <div>
+                                <strong>Arta</strong>
+                                <small>Përdoruese demonstrative</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="review-stars">★★★★★</div>
+
+                        <p>
+                            "Shporta dhe procesi i porositjes janë
+                            shumë të lehta për t'u përdorur."
+                        </p>
+
+                        <div class="review-user">
+                            <div class="review-avatar">L</div>
+
+                            <div>
+                                <strong>Leon</strong>
+                                <small>Përdorues demonstrativ</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="review-stars">★★★★★</div>
+
+                        <p>
+                            "Dizajni është modern dhe kategoritë
+                            e bëjnë kërkimin më të lehtë."
+                        </p>
+
+                        <div class="review-user">
+                            <div class="review-avatar">E</div>
+
+                            <div>
+                                <strong>Era</strong>
+                                <small>Përdoruese demonstrative</small>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="review-form-wrapper">
+
+                    <h3>Jep vlerësimin tënd</h3>
+
+                    <form id="reviewForm" class="review-form">
+
+                        <input
+                            type="text"
+                            id="reviewName"
+                            placeholder="Emri yt"
+                            required
+                        >
+
+                        <select id="reviewRating" required>
+                            <option value="">Zgjedh vlerësimin</option>
+                            <option value="5">5 yje</option>
+                            <option value="4">4 yje</option>
+                            <option value="3">3 yje</option>
+                            <option value="2">2 yje</option>
+                            <option value="1">1 yll</option>
+                        </select>
+
+                        <textarea
+                            id="reviewMessage"
+                            placeholder="Shkruaj përshtypjet e tua..."
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="btn btn-primary">
+                            Dërgo vlerësimin
+                        </button>
+
+                    </form>
+
+
+                    <div class="review-list" id="reviewList"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT
+        ====================================== -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">NA KONTAKTO</span>
+
+                    <h2>Jemi këtu për të të ndihmuar</h2>
+
+                    <p>
+                        Na dërgo pyetjet, sugjerimet apo komentet e tua.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-information">
+
+                        <h3>Informacionet e kontaktit</h3>
+
+                        <p>
+                            Për çdo pyetje rreth platformës mund të
+                            përdorësh formularin e kontaktit.
+                        </p>
+
+
+                        <div class="contact-item">
+                            <span><i class="fa-solid fa-envelope"></i></span>
+
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@foodexpress.example</p>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <span><i class="fa-solid fa-phone"></i></span>
+
+                            <div>
+                                <strong>Telefoni</strong>
+                                <p>+383 00 000 000</p>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <span><i class="fa-solid fa-location-dot"></i></span>
+
+                            <div>
+                                <strong>Lokacioni</strong>
+                                <p>Kosovë</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <form class="contact-form" id="contactForm">
+
+                        <h3>Dërgo një mesazh</h3>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="contactName">Emri</label>
+
+                                <input
+                                    type="text"
+                                    id="contactName"
+                                    placeholder="Shkruaj emrin"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email</label>
+
+                                <input
+                                    type="email"
+                                    id="contactEmail"
+                                    placeholder="email@example.com"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subjekti</label>
+
+                            <input
+                                type="text"
+                                id="contactSubject"
+                                placeholder="Subjekti i mesazhit"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="contactMessage">
+                                Mesazhi yt
+                            </label>
+
+                            <textarea
+                                id="contactMessage"
+                                placeholder="Shkruaj mesazhin këtu..."
+                                required
+                            ></textarea>
+                        </div>
+
+
+                        <button type="submit" class="btn btn-primary">
+                            Dërgo mesazhin
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             NEWSLETTER
+        ====================================== -->
+
+        <section class="newsletter-section">
+
+            <div class="container newsletter-content">
+
+                <div>
+                    <span class="section-label">QËNDRO I INFORMUAR</span>
+
+                    <h2>Merr lajmet dhe ofertat tona!</h2>
+
+                    <p>
+                        Regjistrohu për të marrë informacione
+                        rreth ofertave dhe përditësimeve.
+                    </p>
+                </div>
+
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Shkruaj email adresën"
+                        required
+                    >
+
+                    <button type="submit">
+                        Regjistrohu
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="main-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </span>
+
+                    <span>
+                        Food<span>Express</span>
+                        <small>Shija vjen te ti</small>
+                    </span>
+                </a>
+
+                <p>
+                    FoodExpress është platformë demonstrative
+                    për porositjen dhe organizimin e dërgesave
+                    të ushqimit përmes internetit.
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Lidhjet</h3>
+
+                <a href="#home">Ballina</a>
+                <a href="#restaurants">Restorantet</a>
+                <a href="#categories">Kategoritë</a>
+                <a href="#menu">Menuja</a>
+                <a href="#offers">Ofertat</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Informacion</h3>
+
+                <a href="#about">Rreth nesh</a>
+                <a href="#how-it-works">Si funksionon</a>
+                <a href="#reviews">Vlerësimet</a>
+                <a href="#contact">Kontakti</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Shërbimet</h3>
+
+                <a href="#menu">Porosit ushqim</a>
+                <a href="#tracking">Ndiq porosinë</a>
+                <a href="#favorites">Favoritet</a>
+                <a href="#orderHistory">Historia e porosive</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>
+                    © <span id="currentYear"></span> FoodExpress.
+                    Të gjitha të drejtat e rezervuara.
+                </p>
+
+                <p>Projekt demonstrativ për Informatikën e Biznesit.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         CART OVERLAY
+    ====================================== -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <!-- =====================================
+         SHOPPING CART SIDEBAR
+    ====================================== -->
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <div>
+                <h2>Shporta ime</h2>
+                <p>Kontrollo produktet e zgjedhura.</p>
+            </div>
+
+            <button id="closeCart" aria-label="Mbyll shportën">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-message">
+                Shporta jote është bosh.
+            </p>
+
+        </div>
+
+
+        <div class="cart-coupon">
+
+            <label for="couponInput">Kodi promocional</label>
+
+            <div class="coupon-input-group">
+
+                <input
+                    type="text"
+                    id="couponInput"
+                    placeholder="Shkruaj kodin"
+                >
+
+                <button id="applyCoupon" type="button">
+                    Apliko
+                </button>
+
+            </div>
+
+            <p id="couponMessage"></p>
+
+        </div>
+
+
+        <div class="cart-summary">
+
+            <div class="summary-row">
+                <span>Nëntotali</span>
+                <strong id="cartSubtotal">€0.00</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Dërgesa</span>
+                <strong id="deliveryFee">€0.00</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Zbritja</span>
+                <strong id="discountAmount">€0.00</strong>
+            </div>
+
+            <div class="summary-row total-row">
+                <span>Totali</span>
+                <strong id="cartTotal">€0.00</strong>
+            </div>
+
+            <button class="btn btn-primary checkout-button"
+                id="checkoutButton">
+                Vazhdo te porosia
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================
+         CHECKOUT MODAL
+    ====================================== -->
+
+    <div class="checkout-modal" id="checkoutModal">
+
+        <div class="checkout-box">
+
+            <div class="checkout-header">
+
+                <div>
+                    <h2>Konfirmo porosinë</h2>
+                    <p>Plotëso të dhënat për porosinë tënde.</p>
+                </div>
+
+                <button id="closeCheckout" aria-label="Mbyll">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <form id="checkoutForm" class="checkout-form">
+
+                <div class="form-group">
+
+                    <label for="customerName">Emri dhe mbiemri</label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Shkruaj emrin"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerPhone">Numri i telefonit</label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="+383..."
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerAddress">Adresa e dërgesës</label>
+
+                    <input
+                        type="text"
+                        id="customerAddress"
+                        placeholder="Qyteti, rruga, numri"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="paymentMethod">Mënyra e pagesës</label>
+
+                    <select id="paymentMethod" required>
+
+                        <option value="Cash">
+                            Pagesë me para në dorë
+                        </option>
+
+                        <option value="Card">
+                            Kartelë (vetëm demonstrim)
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="orderNotes">Shënime për porosinë</label>
+
+                    <textarea
+                        id="orderNotes"
+                        placeholder="Shkruaj ndonjë kërkesë shtesë..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="checkout-total">
+
+                    <span>Totali për pagesë</span>
+
+                    <strong id="checkoutTotal">€0.00</strong>
+
+                </div>
+
+
+                <button type="submit" class="btn btn-primary">
+                    Konfirmo porosinë
+                    <i class="fa-solid fa-check"></i>
+                </button>
+
+                <p class="demo-notice">
+                    Ky është proces demonstrativ. Nuk kryhet pagesë reale.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         ADMINISTRATION PANEL
+    ====================================== -->
+
+    <section class="admin-section" id="adminPanel">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">MENAXHIMI</span>
+
+                    <h2>Paneli demonstrativ i administratorit</h2>
+
+                    <p>
+                        Informacione për produktet, porositë dhe favoritet.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="admin-stats">
+
+                <article class="admin-stat-card">
+                    <i class="fa-solid fa-box"></i>
+                    <span>Produkte</span>
+                    <strong id="adminProducts">0</strong>
+                </article>
+
+
+                <article class="admin-stat-card">
+                    <i class="fa-solid fa-receipt"></i>
+                    <span>Porosi</span>
+                    <strong id="adminOrders">0</strong>
+                </article>
+
+
+                <article class="admin-stat-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Favoritete</span>
+                    <strong id="adminFavorites">0</strong>
+                </article>
+
+            </div>
+
+
+            <div class="admin-product-form-wrapper">
+
+                <h3>Shto produkt të ri</h3>
+
+                <form id="adminProductForm" class="admin-product-form">
+
+                    <input
+                        type="text"
+                        id="adminProductName"
+                        placeholder="Emri i produktit"
+                        required
+                    >
+
+                    <input
+                        type="number"
+                        id="adminProductPrice"
+                        placeholder="Çmimi"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+
+                    <select id="adminProductCategory" required>
+
+                        <option value="">Kategoria</option>
+                        <option value="pizza">Pizza</option>
+                        <option value="burger">Burger</option>
+                        <option value="pasta">Pasta</option>
+                        <option value="salad">Sallata</option>
+                        <option value="dessert">Ëmbëlsira</option>
+                        <option value="drink">Pije</option>
+                        <option value="traditional">Tradicionale</option>
+
+                    </select>
+
+
+                    <input
+                        type="url"
+                        id="adminProductImage"
+                        placeholder="Linku i fotografisë"
+                    >
+
+                    <button type="submit" class="btn btn-primary">
+                        Shto produktin
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         TOAST NOTIFICATION
+    ====================================== -->
+
+    <div class="toast" id="toast"></div>
+
+
+    <!-- =====================================
+         BACK TO TOP
+    ====================================== -->
+
+    <button class="back-to-top" id="backToTop"
+        aria-label="Kthehu në fillim">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
